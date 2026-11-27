@@ -1,0 +1,16 @@
+{
+  "name": "datetime",
+  "version": "1.0.0",
+  "title": "مكتبة datetime للغة APL",
+  "description": "كلمات عربية إضافية للغة APL (datetime).",
+  "entry": "datetime_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "datetime"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-datetime"
+}
