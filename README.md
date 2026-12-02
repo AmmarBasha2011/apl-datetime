@@ -41,6 +41,12 @@
 | `رقم_الثانية` | `second` | خاصية |
 | `رقم_الميكروثانية` | `microsecond` | خاصية |
 | `أيام_الفرق` | `days` | خاصية |
+| `أيام_من_التاريخ` | `datetime.date.toordinal` | دالة |
+| `التاريخ_إلى_نص` | `datetime.date.isoformat` | دالة |
+| `حوّل_نص_لوقت` | `datetime.datetime.fromisoformat` | دالة |
+| `فرق_الوقت` | `datetime.timedelta` | دالة |
+| `فك_الوقت` | `datetime.datetime.strptime` | دالة |
+| `نسق_الوقت` | `datetime.datetime.strftime` | دالة |
 
 ## الملفات
 

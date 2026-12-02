@@ -18,6 +18,12 @@ DATETIME_FUNCS = {
     "الوقت_عالمي_الآن": "datetime.datetime.utcnow",
     "حوّل_نص_لتاريخ": "datetime.date.fromisoformat",
     "التاريخ_من_رقم": "datetime.date.fromordinal",
+    "أيام_من_التاريخ": "datetime.date.toordinal",
+    "التاريخ_إلى_نص": "datetime.date.isoformat",
+    "حوّل_نص_لوقت": "datetime.datetime.fromisoformat",
+    "فرق_الوقت": "datetime.timedelta",
+    "فك_الوقت": "datetime.datetime.strptime",
+    "نسق_الوقت": "datetime.datetime.strftime",
 }
 
 DATETIME_PATTERN = r"(?<![\w.\u0600-\u06FF])(" + "|".join(sorted(DATETIME_FUNCS.keys(), key=len, reverse=True)) + r")\s*\("
